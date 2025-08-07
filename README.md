@@ -1,2 +1,2 @@
 # ReactProject
-this is react project
+This portfolio project
